@@ -1,5 +1,7 @@
 # Maintenance Log
 
+How to use this: Every time a tenant reports something broken, write it down: date, what it is, priority, who fixed it, when, and what it cost. This protects you if a tenant claims you ignored a repair, and helps you spot repeat problems (the same leak twice in one year).
+
 **Property address:** [________________________________________________]
 
 **Tenant(s):** [________________________________________________]

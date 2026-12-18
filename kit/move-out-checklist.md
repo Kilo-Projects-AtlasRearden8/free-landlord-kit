@@ -1,5 +1,7 @@
 # Move-Out Checklist
 
+How to use this: After a tenant moves out, walk through the unit again. Compare each item to the move-in checklist you signed at the start. Note anything damaged beyond normal wear and tear, take photos, and estimate repair costs. Both of you sign.
+
 **Property address:** [________________________________________________]
 
 **Tenant(s):** [________________________________________________]

@@ -1,5 +1,7 @@
 # Lease Addendum
 
+How to use this: Use this form when you want to add or change terms in an existing lease without rewriting the whole thing — for example, the monthly rent, late fee, due date, security deposit, pet policy, parking, or smoking rules. Print it, fill in the blanks, and have both you and the tenant sign. Attach it to the original lease and keep it with your records.
+
 **Property address:** [________________________________________________]
 
 **Landlord:** [________________________________________________]

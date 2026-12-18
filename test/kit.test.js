@@ -97,3 +97,14 @@ test('every HTML document is fillable with input fields', () => {
     assert.ok(inputCount >= 5, `${base} has too few input fields (${inputCount})`);
   }
 });
+
+test('README local links resolve to existing files', () => {
+  const readme = fs.readFileSync(path.join(ROOT, 'README.md'), 'utf8');
+  const links = [...readme.matchAll(/\]\(([^)]+)\)/g)].map((m) => m[1]);
+  const relativeLinks = links.filter((l) => !l.startsWith('http') && !l.startsWith('#'));
+  assert.ok(relativeLinks.length > 0, 'README has no local links');
+  for (const link of relativeLinks) {
+    const target = path.join(ROOT, link);
+    assert.ok(fs.existsSync(target), `README local link does not resolve: ${link}`);
+  }
+});

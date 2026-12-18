@@ -1,5 +1,7 @@
 # Rent Ledger
 
+How to use this: Record every rent payment when it arrives — date, period covered, amount, payment method, and balance due. This is your most important record if a tenant ever disputes whether rent was paid. Keep it with the lease, and photograph or scan each completed page.
+
 **Property address:** [________________________________________________]
 
 **Tenant(s):** [________________________________________________]

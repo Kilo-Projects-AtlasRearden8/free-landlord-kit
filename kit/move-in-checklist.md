@@ -1,5 +1,7 @@
 # Move-In Checklist
 
+How to use this: Walk through the unit with the tenant before they move in. Go room by room, note the condition of each item, take photos, and both of you sign. Keep this with the lease — it's your baseline if the tenant later claims damage was already there.
+
 **Property address:** [________________________________________________]
 
 **Tenant(s):** [________________________________________________]
