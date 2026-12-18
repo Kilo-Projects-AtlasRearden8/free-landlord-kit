@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Rent Ledger — Free Landlord Kit</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11pt; line-height: 1.5; color: #111; padding: 16mm; }
+  h1 { text-align: center; font-size: 15pt; margin-bottom: 2pt; }
+  .org { text-align: center; font-size: 9pt; color: #555; margin-bottom: 12pt; }
+  .section { margin-bottom: 12pt; }
+  .section h2 { font-size: 11pt; border-bottom: 1px solid #333; padding-bottom: 2pt; margin-bottom: 6pt; }
+  .field-row { display: flex; gap: 8pt; margin-bottom: 5pt; flex-wrap: wrap; }
+  .field { flex: 1 1 140pt; }
+  .field label { display: block; font-size: 8pt; color: #444; margin-bottom: 1pt; }
+  input[type="text"], select { width: 100%; border: none; border-bottom: 1px solid #111; padding: 1.5pt 0; font: inherit; background: transparent; box-sizing: border-box; }
+  input[type="text"]::placeholder { color: #999; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin-top: 4pt; }
+  th, td { border: 1px solid #333; padding: 3.5pt 5pt; text-align: left; font-size: 10pt; }
+  th { background: #eee; font-weight: 600; }
+  td input, td select { width: 100%; border: none; padding: 1pt 0; background: transparent; font: inherit; box-sizing: border-box; }
+  .totals { margin-top: 8pt; font-size: 10pt; }
+  .tip { font-size: 8.5pt; color: #444; margin-top: 10pt; }
+  .print-note { font-size: 8pt; color: #666; margin-top: 14pt; border-top: 1px solid #999; padding-top: 4pt; }
+  @media print { body { padding: 0; } input::placeholder { color: #aaa; } }
+</style>
+</head>
+<body>
+
+<h1>Rent Ledger</h1>
+<p class="org">Free Landlord Kit &middot; Credit: Asdale Dynamics, LLC &middot; Education only &mdash; not legal advice</p>
+
+<div class="section">
+  <h2>Property &amp; tenant</h2>
+  <div class="field-row">
+    <div class="field"><label>Property address</label><input type="text" placeholder="Street, city, state, ZIP"></div>
+    <div class="field"><label>Tenant(s)</label><input type="text" placeholder="Tenant names"></div>
+    <div class="field" style="flex:0 0 150pt;"><label>Monthly rent</label><input type="text" placeholder="$0.00"></div>
+    <div class="field" style="flex:0 0 150pt;"><label>Rent due on the ___ of each month</label><input type="text" placeholder="1st"></div>
+  </div>
+  <p style="font-size:9.5pt; margin:4pt 0;">Record every payment when it is received. Keep this ledger with the lease &mdash; it is your evidence if a rent or security-deposit dispute ever comes up.</p>
+</div>
+
+<div class="section">
+  <h2>Payment record</h2>
+  <table>
+    <thead><tr><th style="width:12%">Date</th><th style="width:16%">Period covered</th><th style="width:14%">Amount paid</th><th style="width:16%">Payment method</th><th style="width:14%">Balance due</th><th>Notes / late fee</th></tr></thead>
+    <tbody>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="MM/DD &ndash; MM/DD"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Cash / check / Venmo / Zelle"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="section totals">
+  <div class="field-row">
+    <div class="field" style="flex:0 0 160pt;"><label>Yearly rent total</label><input type="text" placeholder="$0.00"></div>
+    <div class="field" style="flex:0 0 160pt;"><label>Total late fees</label><input type="text" placeholder="$0.00"></div>
+  </div>
+</div>
+
+<p class="tip">Tip: payment methods include cash, check, money order, Venmo, Zelle, and bank transfer. Photograph or scan each completed page and store it with your lease &mdash; never rely on text messages alone as proof of payment.</p>
+
+<p class="print-note">Education only. Not legal advice. Review with a qualified attorney before use. Credit: Asdale Dynamics, LLC.</p>
+
+</body>
+</html>

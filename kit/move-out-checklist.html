@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Move-Out Checklist — Free Landlord Kit</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11pt; line-height: 1.5; color: #111; padding: 16mm; }
+  h1 { text-align: center; font-size: 15pt; margin-bottom: 2pt; }
+  .org { text-align: center; font-size: 9pt; color: #555; margin-bottom: 12pt; }
+  .section { margin-bottom: 12pt; }
+  .section h2 { font-size: 11pt; border-bottom: 1px solid #333; padding-bottom: 2pt; margin-bottom: 6pt; }
+  .field-row { display: flex; gap: 8pt; margin-bottom: 5pt; flex-wrap: wrap; }
+  .field { flex: 1 1 140pt; }
+  .field label { display: block; font-size: 8pt; color: #444; margin-bottom: 1pt; }
+  input[type="text"], select { width: 100%; border: none; border-bottom: 1px solid #111; padding: 1.5pt 0; font: inherit; background: transparent; box-sizing: border-box; }
+  input[type="text"]::placeholder { color: #999; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin-top: 4pt; }
+  th, td { border: 1px solid #333; padding: 3.5pt 5pt; text-align: left; font-size: 10pt; }
+  th { background: #eee; font-weight: 600; }
+  td input, td select { width: 100%; border: none; padding: 1pt 0; background: transparent; font: inherit; box-sizing: border-box; }
+  .meter { display: flex; gap: 14pt; margin-top: 6pt; flex-wrap: wrap; }
+  .meter div { flex: 0 0 150pt; }
+  .sig { margin-top: 12pt; display: flex; gap: 22pt; flex-wrap: wrap; }
+  .sig div { flex: 1 1 150pt; }
+  .sigline { border-bottom: 1px solid #111; padding-bottom: 1pt; margin-bottom: 2pt; }
+  .print-note { font-size: 8pt; color: #666; margin-top: 14pt; border-top: 1px solid #999; padding-top: 4pt; }
+  @media print { body { padding: 0; } input::placeholder { color: #aaa; } }
+</style>
+</head>
+<body>
+
+<h1>Move-Out Checklist</h1>
+<p class="org">Free Landlord Kit &middot; Credit: Asdale Dynamics, LLC &middot; Education only &mdash; not legal advice</p>
+
+<div class="section">
+  <h2>Property &amp; tenant</h2>
+  <div class="field-row">
+    <div class="field"><label>Property address</label><input type="text" placeholder="Street, city, state, ZIP"></div>
+    <div class="field"><label>Tenant(s)</label><input type="text" placeholder="Tenant names"></div>
+    <div class="field" style="flex: 0 0 140pt;"><label>Move-out date</label><input type="text" placeholder="MM/DD/YYYY"></div>
+    <div class="field" style="flex: 0 0 140pt;"><label>Keys returned</label><input type="text" placeholder="MM/DD/YYYY"></div>
+  </div>
+  <p style="font-size:9.5pt; margin:4pt 0;">Walk through the unit with the tenant after move-out. Compare against the move-in checklist. Note any damage beyond normal wear and tear, and take photos.</p>
+</div>
+
+<div class="section">
+  <h2>Condition checklist at move-out</h2>
+  <table>
+    <thead><tr><th style="width:22%">Room / item</th><th style="width:30%">Condition at move-out</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>Entry / front door</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Locks and keys</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Living room</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Walls and ceiling</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Floors and carpet</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Windows and locks</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Kitchen</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Stove / oven</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Refrigerator</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Sink and faucet</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Cabinets and drawers</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Bathroom</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Toilet</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Sink and faucet</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Shower / tub</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Ventilation fan</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Bedroom 1</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Bedroom 2</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Smoke alarm</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Carbon monoxide alarm</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Thermostat / HVAC</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Water heater</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Laundry hookups</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Outdoor / porch</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Mailbox</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Parking space</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td>Meter readings</td><td><input type="text" placeholder="Condition"></td><td><input type="text" placeholder="Notes"></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="section">
+  <h2>Meter readings &amp; move-out condition</h2>
+  <div style="display:flex; gap:14pt; margin-top:6pt; flex-wrap:wrap;">
+    <div style="flex:0 0 150pt;"><label>Electric</label><input type="text" placeholder="Reading"></div>
+    <div style="flex:0 0 150pt;"><label>Gas</label><input type="text" placeholder="Reading"></div>
+    <div style="flex:0 0 150pt;"><label>Water</label><input type="text" placeholder="Reading"></div>
+  </div>
+  <div class="field-row">
+    <div class="field" style="flex:0 0 120pt;"><label>Move-out cleaning completed</label><select><option>Yes</option><option>No</option></select></div>
+  </div>
+  <div class="field"><label>Damage beyond normal wear and tear</label><textarea style="height:48pt;" placeholder="Describe any damage"></textarea></div>
+  <div class="field" style="flex:0 0 160pt;"><label>Estimated repair cost</label><input type="text" placeholder="$0.00"></div>
+</div>
+
+<div class="section">
+  <h2>Signatures</h2>
+  <div class="sig">
+    <div>
+      <div class="sigline">Landlord signature</div>
+      <div style="font-size:8pt; color:#444;">Date: <input type="text" placeholder="MM/DD/YYYY"></div>
+    </div>
+    <div>
+      <div class="sigline">Tenant signature</div>
+      <div style="font-size:8pt; color:#444;">Date: <input type="text" placeholder="MM/DD/YYYY"></div>
+    </div>
+    <div>
+      <div class="sigline">Tenant signature</div>
+      <div style="font-size:8pt; color:#444;">Date: <input type="text" placeholder="MM/DD/YYYY"></div>
+    </div>
+  </div>
+</div>
+
+<p class="print-note">Education only. Not legal advice. Review with a qualified attorney before use. Credit: Asdale Dynamics, LLC.</p>
+
+</body>
+</html>

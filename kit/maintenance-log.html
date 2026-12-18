@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Maintenance Log — Free Landlord Kit</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11pt; line-height: 1.5; color: #111; padding: 16mm; }
+  h1 { text-align: center; font-size: 15pt; margin-bottom: 2pt; }
+  .org { text-align: center; font-size: 9pt; color: #555; margin-bottom: 12pt; }
+  .section { margin-bottom: 12pt; }
+  .section h2 { font-size: 11pt; border-bottom: 1px solid #333; padding-bottom: 2pt; margin-bottom: 6pt; }
+  .field-row { display: flex; gap: 8pt; margin-bottom: 5pt; flex-wrap: wrap; }
+  .field { flex: 1 1 140pt; }
+  .field label { display: block; font-size: 8pt; color: #444; margin-bottom: 1pt; }
+  input[type="text"], select { width: 100%; border: none; border-bottom: 1px solid #111; padding: 1.5pt 0; font: inherit; background: transparent; box-sizing: border-box; }
+  input[type="text"]::placeholder { color: #999; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin-top: 4pt; }
+  th, td { border: 1px solid #333; padding: 3.5pt 5pt; text-align: left; font-size: 10pt; }
+  th { background: #eee; font-weight: 600; }
+  td input, td select { width: 100%; border: none; padding: 1pt 0; background: transparent; font: inherit; box-sizing: border-box; }
+  .totals { margin-top: 8pt; font-size: 10pt; }
+  .tip { font-size: 8.5pt; color: #444; margin-top: 10pt; }
+  .print-note { font-size: 8pt; color: #666; margin-top: 14pt; border-top: 1px solid #999; padding-top: 4pt; }
+  @media print { body { padding: 0; } input::placeholder { color: #aaa; } }
+</style>
+</head>
+<body>
+
+<h1>Maintenance Log</h1>
+<p class="org">Free Landlord Kit &middot; Credit: Asdale Dynamics, LLC &middot; Education only &mdash; not legal advice</p>
+
+<div class="section">
+  <h2>Property &amp; tenant</h2>
+  <div class="field-row">
+    <div class="field"><label>Property address</label><input type="text" placeholder="Street, city, state, ZIP"></div>
+    <div class="field"><label>Tenant(s)</label><input type="text" placeholder="Tenant names"></div>
+  </div>
+  <p style="font-size:9.5pt; margin:4pt 0;">Record every repair request and every repair you make. A complete log protects you if a tenant claims you ignored a repair, and helps you spot repeat problems.</p>
+</div>
+
+<div class="section">
+  <h2>Repair record</h2>
+  <table>
+    <thead><tr><th style="width:12%">Date reported</th><th style="width:14%">Reported by</th><th style="width:24%">Issue</th><th style="width:10%">Priority</th><th style="width:12%">Date fixed</th><th style="width:16%">Fixed by / vendor</th><th style="width:10%">Cost</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+      <tr><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Tenant / landlord"></td><td><input type="text" placeholder="Describe the issue"></td><td><select><option>High</option><option>Medium</option><option>Low</option></select></td><td><input type="text" placeholder="MM/DD/YYYY"></td><td><input type="text" placeholder="Name or company"></td><td><input type="text" placeholder="$0.00"></td><td><input type="text" placeholder="Notes"></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="section totals">
+  <div class="field-row">
+    <div class="field" style="flex:0 0 160pt;"><label>Yearly maintenance total</label><input type="text" placeholder="$0.00"></div>
+  </div>
+  <div class="field-row">
+    <div class="field" style="flex:0 0 160pt;"><label>Plumber</label><input type="text" placeholder="Phone"></div>
+    <div class="field" style="flex:0 0 160pt;"><label>Electrician</label><input type="text" placeholder="Phone"></div>
+    <div class="field" style="flex:0 0 160pt;"><label>HVAC</label><input type="text" placeholder="Phone"></div>
+  </div>
+</div>
+
+<p class="tip">Priority: High (health/safety), Medium, Low. Keep copies of receipts and invoices with this log.</p>
+
+<p class="print-note">Education only. Not legal advice. Review with a qualified attorney before use. Credit: Asdale Dynamics, LLC.</p>
+
+</body>
+</html>

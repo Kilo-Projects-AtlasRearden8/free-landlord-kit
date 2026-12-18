@@ -1,0 +1,11 @@
+{
+  "name": "free-landlord-kit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Free printable paperwork kit for small landlords: lease addendum, move-in/move-out checklist, rent ledger, maintenance log, and notice templates. Markdown + fillable HTML. Credit: Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Asdale Dynamics, LLC",
+  "scripts": {
+    "test": "node --test"
+  }
+}

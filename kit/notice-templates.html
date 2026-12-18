@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Notice Templates — Free Landlord Kit</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-size: 11pt; line-height: 1.5; color: #111; padding: 16mm; }
+  h1 { text-align: center; font-size: 15pt; margin-bottom: 2pt; }
+  .org { text-align: center; font-size: 9pt; color: #555; margin-bottom: 10pt; }
+  .warning { font-size: 8.5pt; color: #8a5a00; background: #fff8e6; border: 1px solid #e3cf8a; padding: 6pt 10pt; margin-bottom: 12pt; }
+  .notice { margin-bottom: 18pt; page-break-inside: avoid; }
+  .notice h2 { font-size: 11pt; border-bottom: 1px solid #333; padding-bottom: 2pt; margin-bottom: 6pt; }
+  .notice p { margin: 4pt 0; text-align: justify; }
+  .field-row { display: flex; gap: 8pt; margin-bottom: 5pt; flex-wrap: wrap; }
+  .field { flex: 1 1 140pt; }
+  .field label { display: block; font-size: 8pt; color: #444; margin-bottom: 1pt; }
+  input[type="text"], select { width: 100%; border: none; border-bottom: 1px solid #111; padding: 1.5pt 0; font: inherit; background: transparent; box-sizing: border-box; }
+  input[type="text"]::placeholder { color: #999; font-style: italic; }
+  .sig { margin-top: 10pt; display: flex; gap: 22pt; flex-wrap: wrap; }
+  .sig div { flex: 1 1 150pt; }
+  .sigline { border-bottom: 1px solid #111; padding-bottom: 1pt; margin-bottom: 2pt; }
+  .print-note { font-size: 8pt; color: #666; margin-top: 14pt; border-top: 1px solid #999; padding-top: 4pt; }
+  @media print { body { padding: 0; } input::placeholder { color: #aaa; } }
+</style>
+</head>
+<body>
+
+<h1>Notice Templates</h1>
+<p class="org">Free Landlord Kit &middot; Credit: Asdale Dynamics, LLC &middot; Education only &mdash; not legal advice</p>
+
+<div class="warning">Fill in the blanks, print or hand-deliver the notice, and keep a copy with the date you gave it. Notice rules vary by state and city &mdash; for example, Indiana notice periods differ from other states. Check your local rules before sending any notice.</div>
+
+<div class="notice">
+  <h2>1. Notice to Pay Rent or Quit</h2>
+  <p><strong>To:</strong> <input type="text" placeholder="Tenant name(s)"> &nbsp;&nbsp; (tenant)</p>
+  <p><strong>Property address:</strong> <input type="text" placeholder="Street, city, state, ZIP"></p>
+  <p>You are hereby notified that rent in the amount of <input type="text" placeholder="$0.00"> for the period of <input type="text" placeholder="MM/DD &ndash; MM/DD"> is due and unpaid. You are required to pay the full amount within <input type="text" placeholder="3"> days of receiving this notice, or vacate the property. If you fail to pay or vacate, the landlord may begin legal proceedings to recover possession of the property.</p>
+  <div class="field-row">
+    <div class="field" style="flex:0 0 140pt;"><label>Amount due</label><input type="text" placeholder="$0.00"></div>
+    <div class="field" style="flex:0 0 140pt;"><label>Deadline date</label><input type="text" placeholder="MM/DD/YYYY"></div>
+  </div>
+  <div class="sig">
+    <div>
+      <div class="sigline">Landlord signature</div>
+      <div style="font-size:8pt; color:#444;">Date: <input type="text" placeholder="MM/DD/YYYY"></div>
+    </div>
+  </div>
+  <p style="font-size:9pt; margin-top:6pt;"><strong>Method of delivery:</strong> <input type="text" placeholder="Hand delivery / certified mail / posted on door"></p>
+</div>
+
+<div class="notice">
+  <h2>2. Notice to Enter</h2>
+  <p><strong>To:</strong> <input type="text" placeholder="Tenant name(s)"> &nbsp;&nbsp; (tenant)</p>
+  <p><strong>Property address:</strong> <input type="text" placeholder="Street, city, state, ZIP"></p>
+  <p>The landlord intends to enter the unit on <input type="text" placeholder="MM/DD/YYYY"> at approximately <input type="text" placeholder="time"> for the purpose of: <input type="text" placeholder="repair / inspection / showing"></p>
+  <p>This notice is given <input type="text" placeholder="24"> hours in advance (or as required by your state/local law).</p>
+  <div class="sig">
+    <div>
+      <div class="sigline">Landlord signature</div>
+      <div style="font-size:8pt; color:#444;">Date: <input type="text" placeholder="MM/DD/YYYY"></div>
+    </div>
+  </div>
+</div>
+
+<div class="notice">
+  <h2>3. Notice of Non-Renewal</h2>
+  <p><strong>To:</strong> <input type="text" placeholder="Tenant name(s)"> &nbsp;&nbsp; (tenant)</p>
+  <p><strong>Property address:</strong> <input type="text" placeholder="Street, city, state, ZIP"></p>
+  <p>This notice informs you that the rental agreement for the property above will end on <input type="text" placeholder="MM/DD/YYYY"> and will not be renewed. Please vacate and return all keys by that date.</p>
+  <div class="field-row">
+    <div class="field" style="flex:0 0 140pt;"><label>Move-out date</label><input type="text" placeholder="MM/DD/YYYY"></div>
+    <div class="field"><label>Forwarding address for deposit</label><input type="text" placeholder="Street, city, state, ZIP"></div>
+  </div>
+  <div class="sig">
+    <div>
+      <div class="sigline">Landlord signature</div>
+      <div style="font-size:8pt; color:#444;">Date: <input type="text" placeholder="MM/DD/YYYY"></div>
+    </div>
+  </div>
+</div>
+
+<div class="notice">
+  <h2>4. Late Rent Reminder</h2>
+  <p><strong>To:</strong> <input type="text" placeholder="Tenant name(s)"> &nbsp;&nbsp; (tenant)</p>
+  <p><strong>Property address:</strong> <input type="text" placeholder="Street, city, state, ZIP"></p>
+  <p>Rent of <input type="text" placeholder="$0.00"> for the period of <input type="text" placeholder="MM/DD &ndash; MM/DD"> was due on <input type="text" placeholder="MM/DD/YYYY"> and has not been received. A late fee of <input type="text" placeholder="$0.00"> applies as of <input type="text" placeholder="MM/DD/YYYY">.</p>
+  <p>Please pay the total of <input type="text" placeholder="$0.00"> by <input type="text" placeholder="MM/DD/YYYY">.</p>
+  <div class="sig">
+    <div>
+      <div class="sigline">Landlord signature</div>
+      <div style="font-size:8pt; color:#444;">Date: <input type="text" placeholder="MM/DD/YYYY"></div>
+    </div>
+  </div>
+</div>
+
+<p class="print-note">Education only. Not legal advice. Review with a qualified attorney before use. Credit: Asdale Dynamics, LLC.</p>
+
+</body>
+</html>
